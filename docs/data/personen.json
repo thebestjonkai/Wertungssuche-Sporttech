@@ -3595,6 +3595,20 @@
     "letzterWettkampf": "2026-11-12"
   },
   {
+    "vorname": "Rosa",
+    "nachname": "Berkler",
+    "jahrgang": 2016,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 21.5,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Rosa Stella",
     "nachname": "Berkler",
     "jahrgang": 2016,
@@ -5975,6 +5989,20 @@
     "letzterWettkampf": "2025-11-08"
   },
   {
+    "vorname": "Sofia",
+    "nachname": "Brugellis",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 27.85,
+    "letzterWettkampf": "2026-11-22"
+  },
+  {
     "vorname": "Luis",
     "nachname": "Brümmer",
     "jahrgang": null,
@@ -8331,10 +8359,10 @@
     ],
     "nationen": [],
     "datei": "c",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 13.1,
-    "letzterWettkampf": "2025-11-29"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 22.9,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Noah",
@@ -8890,10 +8918,10 @@
     ],
     "nationen": [],
     "datei": "d",
-    "anzahl": 6,
-    "wettkaempfe": 2,
-    "bestGesamt": 34.1,
-    "letzterWettkampf": "2026-03-29"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 35.54,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Roos",
@@ -12572,15 +12600,15 @@
     "nachname": "Filippova",
     "jahrgang": 2016,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V."
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 7,
-    "wettkaempfe": 3,
-    "bestGesamt": 34.85,
-    "letzterWettkampf": "2026-06-05"
+    "anzahl": 10,
+    "wettkaempfe": 4,
+    "bestGesamt": 35.37,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Marie",
@@ -12754,6 +12782,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 31.48,
     "letzterWettkampf": "2026-06-21"
+  },
+  {
+    "vorname": "Jule",
+    "nachname": "Fischer",
+    "jahrgang": 2017,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "f",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 14.2,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lena",
@@ -19437,6 +19479,20 @@
     "letzterWettkampf": "2026-10-10"
   },
   {
+    "vorname": "Hanna",
+    "nachname": "Hölzle",
+    "jahrgang": 2016,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "h",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 12.7,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Eva",
     "nachname": "HOMEM",
     "jahrgang": 2009,
@@ -20022,6 +20078,20 @@
     "letzterWettkampf": "2026-09-27"
   },
   {
+    "vorname": "Lotte",
+    "nachname": "Huber",
+    "jahrgang": 2016,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "h",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 22.1,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Marlon",
     "nachname": "Huber",
     "jahrgang": 2016,
@@ -20479,6 +20549,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 25.7,
     "letzterWettkampf": "2026-09-19"
+  },
+  {
+    "vorname": "Anna",
+    "nachname": "Immig",
+    "jahrgang": 2018,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "i",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 11.9,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Jane",
@@ -22116,18 +22200,18 @@
     "nachname": "Kappes",
     "jahrgang": 2012,
     "vereine": [
+      "MTV Bad Kreuznach",
       "GER, MTV Bad Kreuznach",
       "MTV Bad Kreuznach 1877 e.V.",
       "RP, Turnverband Mittelrhein",
-      "MTV Bad Kreuznach",
       "MTV Bad Kreuznach 1877 e.V"
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 31,
-    "wettkaempfe": 11,
+    "anzahl": 34,
+    "wettkaempfe": 12,
     "bestGesamt": 46.235,
-    "letzterWettkampf": "2026-10-09"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Jannis",
@@ -23960,6 +24044,20 @@
     "letzterWettkampf": "2026-09-26"
   },
   {
+    "vorname": "Linn",
+    "nachname": "Kockelkorn",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.17,
+    "letzterWettkampf": "2026-11-22"
+  },
+  {
     "vorname": "Shelize",
     "nachname": "Koelewijn",
     "jahrgang": 2011,
@@ -24095,6 +24193,20 @@
     "letzterWettkampf": "2025-11-08"
   },
   {
+    "vorname": "Justus",
+    "nachname": "Koivisto",
+    "jahrgang": 2013,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 13.7,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Darsh",
     "nachname": "KOKRADY",
     "jahrgang": 2011,
@@ -24188,10 +24300,10 @@
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 29.29,
-    "letzterWettkampf": "2026-02-22"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 31.38,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Sarah",
@@ -25002,15 +25114,15 @@
     "nachname": "Krick",
     "jahrgang": 2015,
     "vereine": [
-      "RP, Turnverband Mittelrhein",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "RP, Turnverband Mittelrhein"
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 11,
-    "wettkaempfe": 4,
+    "anzahl": 14,
+    "wettkaempfe": 5,
     "bestGesamt": 39.475,
-    "letzterWettkampf": "2026-05-02"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Marianella Marilyn",
@@ -25533,15 +25645,15 @@
     "nachname": "Kurbanov",
     "jahrgang": 2014,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V."
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 10,
-    "wettkaempfe": 4,
+    "anzahl": 13,
+    "wettkaempfe": 5,
     "bestGesamt": 37.52,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Jonas",
@@ -27522,14 +27634,15 @@
     "nachname": "Lines",
     "jahrgang": null,
     "vereine": [
+      "TB Andernach",
       "Turner Bund 1867 e.V. Andernach"
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.895,
-    "letzterWettkampf": "2026-06-05"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 35.399,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Beatriz",
@@ -27568,10 +27681,10 @@
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.6,
-    "letzterWettkampf": "2026-02-22"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 35.41,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Charlotte",
@@ -28076,10 +28189,10 @@
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 34.82,
-    "letzterWettkampf": "2026-03-29"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 38.32,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Emily",
@@ -28094,6 +28207,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 25.7,
     "letzterWettkampf": "2025-11-08"
+  },
+  {
+    "vorname": "Eliana",
+    "nachname": "Lorenz",
+    "jahrgang": 2018,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "l",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 13.9,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lotta",
@@ -28251,10 +28378,10 @@
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 31.77,
-    "letzterWettkampf": "2026-03-29"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 35.97,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Luisa",
@@ -28872,6 +28999,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 49.41,
     "letzterWettkampf": "2026-11-14"
+  },
+  {
+    "vorname": "Marie",
+    "nachname": "Malassa",
+    "jahrgang": 2016,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 22.4,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Luisa",
@@ -29885,10 +30026,10 @@
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 6,
-    "wettkaempfe": 2,
-    "bestGesamt": 35.46,
-    "letzterWettkampf": "2026-03-29"
+    "anzahl": 9,
+    "wettkaempfe": 3,
+    "bestGesamt": 35.94,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Franziska",
@@ -32368,6 +32509,20 @@
     "letzterWettkampf": "2026-11-12"
   },
   {
+    "vorname": "x",
+    "nachname": "mustermann",
+    "jahrgang": null,
+    "vereine": [
+      "x"
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 1,
+    "wettkaempfe": 1,
+    "bestGesamt": 20.0,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Clara",
     "nachname": "Muth",
     "jahrgang": 2012,
@@ -32936,32 +33091,32 @@
     "nachname": "Nickel",
     "jahrgang": 2018,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V."
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 8,
-    "wettkaempfe": 3,
+    "anzahl": 11,
+    "wettkaempfe": 4,
     "bestGesamt": 36.535,
-    "letzterWettkampf": "2026-06-05"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Isabel",
     "nachname": "Nickel",
     "jahrgang": 2013,
     "vereine": [
+      "MTV Bad Kreuznach",
       "MTV Bad Kreuznach 1877 e.V.",
       "RP, Turnverband Mittelrhein",
-      "MTV Bad Kreuznach",
       "GER, MTV Bad Kreuznach"
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 26,
-    "wettkaempfe": 10,
+    "anzahl": 29,
+    "wettkaempfe": 11,
     "bestGesamt": 43.56,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Marion",
@@ -33037,6 +33192,20 @@
     "letzterWettkampf": "2026-10-24"
   },
   {
+    "vorname": "Lucien",
+    "nachname": "Niederkohr",
+    "jahrgang": 2017,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "n",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 14.4,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Lucienne",
     "nachname": "Niederkohr",
     "jahrgang": 2017,
@@ -33056,15 +33225,15 @@
     "nachname": "Niederkohr",
     "jahrgang": 2016,
     "vereine": [
-      "TSV Mannheim von 1846 e.V.",
-      "TSV Mannheim"
+      "TSV Mannheim",
+      "TSV Mannheim von 1846 e.V."
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 32.05,
-    "letzterWettkampf": "2026-03-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lenya",
@@ -34638,15 +34807,15 @@
     "nachname": "Opp",
     "jahrgang": 2016,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V."
     ],
     "nationen": [],
     "datei": "o",
-    "anzahl": 8,
-    "wettkaempfe": 3,
-    "bestGesamt": 36.965,
-    "letzterWettkampf": "2026-10-24"
+    "anzahl": 11,
+    "wettkaempfe": 4,
+    "bestGesamt": 37.03,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Mayari Pauline",
@@ -36098,10 +36267,10 @@
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 5,
+    "wettkaempfe": 2,
     "bestGesamt": 34.15,
-    "letzterWettkampf": "2026-02-22"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Leonhard",
@@ -36401,10 +36570,10 @@
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 29.2,
-    "letzterWettkampf": "2026-02-22"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.75,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Emilia",
@@ -39088,10 +39257,10 @@
     ],
     "nationen": [],
     "datei": "r",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 6,
+    "wettkaempfe": 3,
     "bestGesamt": 37.81,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Tilda Erna",
@@ -39442,6 +39611,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 32.895,
     "letzterWettkampf": "2026-03-29"
+  },
+  {
+    "vorname": "Luca Alina",
+    "nachname": "Riegert",
+    "jahrgang": null,
+    "vereine": [
+      "TB Andernach"
+    ],
+    "nationen": [],
+    "datei": "r",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 37.64,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Luisa",
@@ -41796,18 +41979,19 @@
     "letzterWettkampf": "2026-05-31"
   },
   {
-    "vorname": "jana",
+    "vorname": "Jana",
     "nachname": "Schäfer",
     "jahrgang": 2018,
     "vereine": [
+      "TSV Mannheim",
       "TSV Mannheim von 1846 e.V."
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 5,
+    "wettkaempfe": 2,
     "bestGesamt": 34.34,
-    "letzterWettkampf": "2026-03-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Noah",
@@ -42983,6 +43167,20 @@
     "letzterWettkampf": "2026-10-24"
   },
   {
+    "vorname": "Theresa",
+    "nachname": "Schmitt",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 31.33,
+    "letzterWettkampf": "2026-11-22"
+  },
+  {
     "vorname": "Florian",
     "nachname": "Schmitz",
     "jahrgang": 2011,
@@ -43059,15 +43257,15 @@
     "nachname": "Schneberger",
     "jahrgang": 2017,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
-      "MTV Bad Kreuznach"
+      "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V."
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 12,
-    "wettkaempfe": 4,
+    "anzahl": 15,
+    "wettkaempfe": 5,
     "bestGesamt": 39.13,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Anna",
@@ -43280,6 +43478,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 39.965,
     "letzterWettkampf": "2026-05-31"
+  },
+  {
+    "vorname": "Ida",
+    "nachname": "Schnell",
+    "jahrgang": null,
+    "vereine": [
+      "MTV Bad Kreuznach"
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.21,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Line",
@@ -43964,10 +44176,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 4,
+    "wettkaempfe": 2,
     "bestGesamt": 33.69,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Zohra",
@@ -45041,10 +45253,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 34.81,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Diana",
@@ -45921,10 +46133,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 6,
-    "wettkaempfe": 3,
+    "anzahl": 8,
+    "wettkaempfe": 4,
     "bestGesamt": 32.28,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Josien",
@@ -46636,16 +46848,16 @@
     "nachname": "Spira",
     "jahrgang": 2012,
     "vereine": [
-      "MTV Bad Kreuznach 1877 e.V.",
       "MTV Bad Kreuznach",
+      "MTV Bad Kreuznach 1877 e.V.",
       "RP, Turnverband Mittelrhein"
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 13,
-    "wettkaempfe": 5,
+    "anzahl": 16,
+    "wettkaempfe": 6,
     "bestGesamt": 41.05,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Ingmar",
@@ -47132,10 +47344,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 22.9,
-    "letzterWettkampf": "2026-03-29"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 36.48,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Emilia",
@@ -48581,6 +48793,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 33.53,
     "letzterWettkampf": "2026-02-22"
+  },
+  {
+    "vorname": "Miroslava",
+    "nachname": "Terzi",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "t",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.8,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "1",
@@ -51105,10 +51331,10 @@
     ],
     "nationen": [],
     "datei": "v",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.1,
-    "letzterWettkampf": "2026-02-22"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 34.97,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Rick",
@@ -51709,6 +51935,34 @@
     "wettkaempfe": 1,
     "bestGesamt": 22.4,
     "letzterWettkampf": "2025-11-08"
+  },
+  {
+    "vorname": "Nova",
+    "nachname": "Vogt",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "v",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 30.51,
+    "letzterWettkampf": "2026-11-22"
+  },
+  {
+    "vorname": "Tobias",
+    "nachname": "Vogt",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "v",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 30.29,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Emma",
@@ -53109,16 +53363,16 @@
     "nachname": "Wendel",
     "jahrgang": 2013,
     "vereine": [
+      "MTV Bad Kreuznach",
       "MTV Bad Kreuznach 1877 e.V.",
-      "RP, Turnverband Mittelrhein",
-      "MTV Bad Kreuznach"
+      "RP, Turnverband Mittelrhein"
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 27,
-    "wettkaempfe": 10,
+    "anzahl": 30,
+    "wettkaempfe": 11,
     "bestGesamt": 44.35,
-    "letzterWettkampf": "2026-10-03"
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Julia",
@@ -53256,10 +53510,10 @@
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 12.6,
-    "letzterWettkampf": "2025-11-29"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 13.5,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Jade",
@@ -54199,6 +54453,20 @@
     "letzterWettkampf": "2026-03-29"
   },
   {
+    "vorname": "Livius Wunderle",
+    "nachname": "Wolf",
+    "jahrgang": null,
+    "vereine": [
+      "MTV Bad Kreuznach"
+    ],
+    "nationen": [],
+    "datei": "w",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 37.98,
+    "letzterWettkampf": "2026-11-22"
+  },
+  {
     "vorname": "Joshua",
     "nachname": "Wölfel",
     "jahrgang": 2006,
@@ -54227,6 +54495,20 @@
     "wettkaempfe": 3,
     "bestGesamt": 42.43,
     "letzterWettkampf": "2026-10-24"
+  },
+  {
+    "vorname": "Klara",
+    "nachname": "Wolfram",
+    "jahrgang": null,
+    "vereine": [
+      "MTV Bad Kreuznach"
+    ],
+    "nationen": [],
+    "datei": "w",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 35.68,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Philipp",
@@ -55438,6 +55720,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 52.22,
     "letzterWettkampf": "2026-11-13"
+  },
+  {
+    "vorname": "Franka",
+    "nachname": "Zimmer",
+    "jahrgang": null,
+    "vereine": [
+      "SFG Bernkastel"
+    ],
+    "nationen": [],
+    "datei": "z",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.95,
+    "letzterWettkampf": "2026-11-22"
   },
   {
     "vorname": "Alessja",

@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-11-27T11:44:29Z",
+  "aktualisiert": "2026-11-28T11:19:21Z",
   "events": {
     "01a1be6a-b476-781a-a380-de9079956fde": {
       "name": "3rd Trampoline & Tumbling Junior World Championships and 32nd World Age Group Competitions",
@@ -7,7 +7,7 @@
       "ende": "2026-11-15",
       "status": "offen",
       "manuell": true,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "wertungen": 1159
     },
     "03afebf7-8a57-4ba2-4940-72a51e677747": {
@@ -31,7 +31,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-19T09:00:46.534548Z",
       "wertungen": 0
     },
@@ -164,7 +164,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-17T16:32:11.660724Z",
       "wertungen": 0
     },
@@ -275,6 +275,19 @@
       "zuletztGeladen": "2026-10-11",
       "standSporttech": "2026-09-09T10:55:25.126926Z",
       "wertungen": 252
+    },
+    "301aec11-adb4-428f-4c07-78e7a814298e": {
+      "name": "Vereinsmeisterschaften TBR",
+      "beginn": "2026-11-28",
+      "ende": "2026-11-29",
+      "ausrichter": "TB Ruit",
+      "ausrichterId": "02f8bc5b-60ae-4d70-7628-9caeece4640b",
+      "land": 276,
+      "status": "offen",
+      "manuell": false,
+      "zuletztGeladen": "2026-11-28",
+      "standSporttech": "2026-11-28T07:26:10.46679Z",
+      "wertungen": 0
     },
     "325ea6bf-c4d5-4774-6f94-5ad093174d3d": {
       "name": "Bundesliga Finale",
@@ -397,9 +410,9 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-20T14:53:46.745251Z",
-      "wertungen": 0
+      "wertungen": 33
     },
     "4df253ee-2188-4f40-4a66-4dfbff913130": {
       "name": "Deutsche Hochschulmeisterschaften 2025",
@@ -422,7 +435,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-10-20T12:19:07.332879Z",
       "wertungen": 0
     },
@@ -485,7 +498,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-08T12:05:53.740023Z",
       "wertungen": 0
     },
@@ -876,7 +889,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-22T11:19:50.335197Z",
       "wertungen": 0
     },
@@ -952,7 +965,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-12T20:28:55.474746Z",
       "wertungen": 168
     },
@@ -1173,9 +1186,9 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-11-27",
+      "zuletztGeladen": "2026-11-28",
       "standSporttech": "2026-11-25T14:08:50.661495Z",
-      "wertungen": 0
+      "wertungen": 88
     },
     "eedfea18-a730-4f52-7c09-a54944f7cfb6": {
       "name": "TVM-Synchron 2026",
