@@ -848,6 +848,20 @@
     "letzterWettkampf": "2026-06-25"
   },
   {
+    "vorname": "Leo",
+    "nachname": "Allmendinger",
+    "jahrgang": null,
+    "vereine": [
+      "TB Ruit 1892 e.V."
+    ],
+    "nationen": [],
+    "datei": "a",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 18.48,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Francisca",
     "nachname": "ALMEIDA",
     "jahrgang": 2014,
@@ -1153,6 +1167,20 @@
     "letzterWettkampf": "2026-11-12"
   },
   {
+    "vorname": "Johanna",
+    "nachname": "Ammann",
+    "jahrgang": 1994,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "a",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 33.27,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Leon",
     "nachname": "Ammann",
     "jahrgang": 2014,
@@ -1173,16 +1201,16 @@
     "nachname": "Ammenn",
     "jahrgang": 2003,
     "vereine": [
-      "TSV Mannheim von 1846 e.V.",
       "TSV Mannheim",
+      "TSV Mannheim von 1846 e.V.",
       "UNI Heidelberg"
     ],
     "nationen": [],
     "datei": "a",
-    "anzahl": 15,
-    "wettkaempfe": 6,
+    "anzahl": 17,
+    "wettkaempfe": 7,
     "bestGesamt": 43.07,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Klara",
@@ -1984,10 +2012,10 @@
     ],
     "nationen": [],
     "datei": "a",
-    "anzahl": 2,
-    "wettkaempfe": 1,
+    "anzahl": 4,
+    "wettkaempfe": 2,
     "bestGesamt": 33.01,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Remi",
@@ -3390,10 +3418,10 @@
     ],
     "nationen": [],
     "datei": "b",
-    "anzahl": 16,
-    "wettkaempfe": 6,
+    "anzahl": 18,
+    "wettkaempfe": 7,
     "bestGesamt": 45.41,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Luise",
@@ -3796,6 +3824,20 @@
     "letzterWettkampf": "2026-03-29"
   },
   {
+    "vorname": "Karsten",
+    "nachname": "Bertz",
+    "jahrgang": 1964,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.1,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Makar",
     "nachname": "Bespalov",
     "jahrgang": 2014,
@@ -3833,10 +3875,10 @@
     ],
     "nationen": [],
     "datei": "b",
-    "anzahl": 9,
-    "wettkaempfe": 4,
+    "anzahl": 11,
+    "wettkaempfe": 5,
     "bestGesamt": 35.87,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Paul",
@@ -4126,6 +4168,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 45.7,
     "letzterWettkampf": "2025-02-08"
+  },
+  {
+    "vorname": "Annelie",
+    "nachname": "Birken",
+    "jahrgang": 2017,
+    "vereine": [
+      "TV 1905 Unterbach e.V."
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 33.07,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Maira",
@@ -4888,14 +4944,15 @@
     "nachname": "Borchert",
     "jahrgang": 2017,
     "vereine": [
+      "Turnerbund Hassels 1925 e.V.",
       "TB Hassels"
     ],
     "nationen": [],
     "datei": "b",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.055,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 36.56,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Joseph",
@@ -5390,6 +5447,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 37.94,
     "letzterWettkampf": "2026-10-09"
+  },
+  {
+    "vorname": "Lea",
+    "nachname": "Brandl",
+    "jahrgang": null,
+    "vereine": [
+      "TB Ruit 1892 e.V."
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 22.05,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Emmy",
@@ -6462,10 +6533,10 @@
     ],
     "nationen": [],
     "datei": "b",
-    "anzahl": 7,
-    "wettkaempfe": 3,
+    "anzahl": 9,
+    "wettkaempfe": 4,
     "bestGesamt": 33.07,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Felix",
@@ -7665,14 +7736,15 @@
     "nachname": "Cioutsoucis",
     "jahrgang": 2017,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "c",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.24,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 37.06,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "David",
@@ -8378,6 +8450,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 37.42,
     "letzterWettkampf": "2026-02-07"
+  },
+  {
+    "vorname": "Tristan",
+    "nachname": "Cramme",
+    "jahrgang": 2016,
+    "vereine": [
+      "SV 1930 Rosellen e.V."
+    ],
+    "nationen": [],
+    "datei": "c",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.81,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Ezra",
@@ -9629,14 +9715,15 @@
     "nachname": "Diederich",
     "jahrgang": 2012,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "d",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 6,
+    "wettkaempfe": 2,
     "bestGesamt": 38.0,
-    "letzterWettkampf": "2026-06-20"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Ylvie",
@@ -9721,10 +9808,10 @@
     ],
     "nationen": [],
     "datei": "d",
-    "anzahl": 21,
-    "wettkaempfe": 9,
+    "anzahl": 23,
+    "wettkaempfe": 10,
     "bestGesamt": 47.0,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lene",
@@ -9735,10 +9822,10 @@
     ],
     "nationen": [],
     "datei": "d",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 36.55,
-    "letzterWettkampf": "2026-10-10"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 38.73,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Kai",
@@ -10138,14 +10225,15 @@
     "nachname": "Dokular",
     "jahrgang": 2017,
     "vereine": [
+      "Turnerbund Hassels 1925 e.V.",
       "TB Hassels"
     ],
     "nationen": [],
     "datei": "d",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.205,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 35.4,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Sofya",
@@ -11230,14 +11318,15 @@
     "nachname": "El Makrini",
     "jahrgang": 2016,
     "vereine": [
+      "Turnerbund Hassels 1925 e.V.",
       "TB Hassels"
     ],
     "nationen": [],
     "datei": "e",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.03,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 36.06,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Maya",
@@ -11998,10 +12087,10 @@
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 8,
-    "wettkaempfe": 3,
+    "anzahl": 10,
+    "wettkaempfe": 4,
     "bestGesamt": 37.74,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Marie",
@@ -12110,10 +12199,10 @@
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.04,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.49,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Samuel",
@@ -12224,10 +12313,10 @@
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 10,
-    "wettkaempfe": 4,
+    "anzahl": 12,
+    "wettkaempfe": 5,
     "bestGesamt": 38.55,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Helena",
@@ -12294,10 +12383,10 @@
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.29,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 32.84,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Sean",
@@ -13276,15 +13365,16 @@
     "nachname": "Frankenreiter",
     "jahrgang": 2010,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 6,
-    "wettkaempfe": 2,
-    "bestGesamt": 37.79,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 37.88,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Nikola",
@@ -13515,6 +13605,20 @@
     "wettkaempfe": 7,
     "bestGesamt": 48.345,
     "letzterWettkampf": "2026-07-09"
+  },
+  {
+    "vorname": "Lena",
+    "nachname": "Friedrich",
+    "jahrgang": null,
+    "vereine": [
+      "TB Ruit 1892 e.V."
+    ],
+    "nationen": [],
+    "datei": "f",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 22.96,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Charlotte Marie",
@@ -14714,14 +14818,15 @@
     "nachname": "Giagias",
     "jahrgang": 2018,
     "vereine": [
+      "Turnerbund Hassels 1925 e.V.",
       "TB Hassels"
     ],
     "nationen": [],
     "datei": "g",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.345,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.29,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Laura",
@@ -15462,6 +15567,20 @@
     "letzterWettkampf": "2026-07-10"
   },
   {
+    "vorname": "Emil",
+    "nachname": "Gönner",
+    "jahrgang": 2011,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "g",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 37.69,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Emil Matti",
     "nachname": "Gönner",
     "jahrgang": 2011,
@@ -15474,6 +15593,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 35.78,
     "letzterWettkampf": "2026-04-25"
+  },
+  {
+    "vorname": "Ida",
+    "nachname": "Gönner",
+    "jahrgang": 2014,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "g",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 36.36,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Ida Matilda",
@@ -16797,16 +16930,16 @@
     "nachname": "Güvenli",
     "jahrgang": 2016,
     "vereine": [
-      "TSV Mannheim von 1846 e.V.",
       "TSV Mannheim",
+      "TSV Mannheim von 1846 e.V.",
       "BW, Badischer Turner-Bund e.V."
     ],
     "nationen": [],
     "datei": "g",
-    "anzahl": 22,
-    "wettkaempfe": 8,
+    "anzahl": 24,
+    "wettkaempfe": 9,
     "bestGesamt": 40.14,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Luise",
@@ -17869,10 +18002,10 @@
     ],
     "nationen": [],
     "datei": "h",
-    "anzahl": 24,
-    "wettkaempfe": 9,
+    "anzahl": 26,
+    "wettkaempfe": 10,
     "bestGesamt": 41.96,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Nick Anon",
@@ -18629,16 +18762,16 @@
     "nachname": "Hesse",
     "jahrgang": 2001,
     "vereine": [
-      "TSV Mannheim von 1846 e.V.",
       "TSV Mannheim",
+      "TSV Mannheim von 1846 e.V.",
       "UNI Mannheim"
     ],
     "nationen": [],
     "datei": "h",
-    "anzahl": 15,
-    "wettkaempfe": 5,
+    "anzahl": 17,
+    "wettkaempfe": 6,
     "bestGesamt": 45.295,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Leighton",
@@ -18869,6 +19002,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 39.795,
     "letzterWettkampf": "2025-10-05"
+  },
+  {
+    "vorname": "Luca",
+    "nachname": "Himmels",
+    "jahrgang": 2018,
+    "vereine": [
+      "SV 1930 Rosellen e.V."
+    ],
+    "nationen": [],
+    "datei": "h",
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 31.78,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Jet",
@@ -19194,10 +19341,10 @@
     ],
     "nationen": [],
     "datei": "h",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.515,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 32.57,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Mailin",
@@ -19400,6 +19547,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 12.2,
     "letzterWettkampf": "2026-10-24"
+  },
+  {
+    "vorname": "Oke",
+    "nachname": "Höltgen",
+    "jahrgang": 2016,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "h",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.15,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Amy",
@@ -19645,10 +19806,10 @@
     ],
     "nationen": [],
     "datei": "h",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 6,
+    "wettkaempfe": 2,
     "bestGesamt": 39.39,
-    "letzterWettkampf": "2026-06-20"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Jan Eike",
@@ -20750,6 +20911,20 @@
     "letzterWettkampf": "2026-11-14"
   },
   {
+    "vorname": "Justus",
+    "nachname": "Isopoussu",
+    "jahrgang": 2013,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "i",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 13.7,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Mykyta",
     "nachname": "IVANSKYI",
     "jahrgang": null,
@@ -21092,6 +21267,20 @@
     "wettkaempfe": 3,
     "bestGesamt": 32.335,
     "letzterWettkampf": "2026-09-26"
+  },
+  {
+    "vorname": "Lina",
+    "nachname": "Janko",
+    "jahrgang": 2017,
+    "vereine": [
+      "Turnerbund Hassels 1925 e.V."
+    ],
+    "nationen": [],
+    "datei": "j",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 31.62,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Michelle",
@@ -23382,16 +23571,17 @@
   {
     "vorname": "Madita",
     "nachname": "Klaus",
-    "jahrgang": 2016,
+    "jahrgang": 2015,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.4,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 34.34,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Philipp",
@@ -24191,20 +24381,6 @@
     "wettkaempfe": 1,
     "bestGesamt": 20.7,
     "letzterWettkampf": "2025-11-08"
-  },
-  {
-    "vorname": "Justus",
-    "nachname": "Koivisto",
-    "jahrgang": 2013,
-    "vereine": [
-      "TSV Mannheim"
-    ],
-    "nationen": [],
-    "datei": "k",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 13.7,
-    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Darsh",
@@ -25260,6 +25436,20 @@
     "letzterWettkampf": "2024-05-10"
   },
   {
+    "vorname": "Charlotte",
+    "nachname": "Krull",
+    "jahrgang": 2014,
+    "vereine": [
+      "Turnerbund Hassels 1925 e.V."
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 36.24,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Malina",
     "nachname": "Kruse",
     "jahrgang": 2013,
@@ -25403,6 +25593,34 @@
   },
   {
     "vorname": "Marie",
+    "nachname": "Kuhfuß",
+    "jahrgang": 2015,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 33.96,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
+    "vorname": "Toni",
+    "nachname": "Kuhfuß",
+    "jahrgang": 2019,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.73,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
+    "vorname": "Marie",
     "nachname": "Kuhfu�",
     "jahrgang": 2015,
     "vereine": [
@@ -25487,6 +25705,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 32.3,
     "letzterWettkampf": "2024-06-23"
+  },
+  {
+    "vorname": "Maya",
+    "nachname": "Kuhne",
+    "jahrgang": 2017,
+    "vereine": [
+      "Turnerbund Hassels 1925 e.V."
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.36,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Leonie",
@@ -25849,14 +26081,15 @@
     "nachname": "Kwasniack",
     "jahrgang": 2013,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 38.905,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 39.98,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Alessia",
@@ -26232,14 +26465,15 @@
     "nachname": "Laqua",
     "jahrgang": 2014,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.715,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 35.21,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Arseni",
@@ -26675,14 +26909,15 @@
     "nachname": "Lehrmann",
     "jahrgang": 2017,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "l",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 34.615,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 37.35,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Selina",
@@ -28011,6 +28246,20 @@
     "letzterWettkampf": "2026-10-17"
   },
   {
+    "vorname": "Timo",
+    "nachname": "Loges",
+    "jahrgang": 2016,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "l",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.89,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Sara",
     "nachname": "Loheide",
     "jahrgang": null,
@@ -28325,20 +28574,6 @@
     "wettkaempfe": 13,
     "bestGesamt": 49.84,
     "letzterWettkampf": "2026-10-10"
-  },
-  {
-    "vorname": "Himmels",
-    "nachname": "Luca",
-    "jahrgang": 2018,
-    "vereine": [
-      "SV 1930 Rosellen e.V."
-    ],
-    "nationen": [],
-    "datei": "l",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 30.63,
-    "letzterWettkampf": "2026-06-20"
   },
   {
     "vorname": "Leni",
@@ -29202,6 +29437,20 @@
     "letzterWettkampf": "2026-09-27"
   },
   {
+    "vorname": "Jolie",
+    "nachname": "Mantei",
+    "jahrgang": 2014,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 39.18,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Violetta",
     "nachname": "Mantik",
     "jahrgang": 2016,
@@ -29994,14 +30243,15 @@
     "nachname": "Matt",
     "jahrgang": 2016,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.755,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.21,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Fran",
@@ -30128,6 +30378,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 42.285,
     "letzterWettkampf": "2024-05-10"
+  },
+  {
+    "vorname": "Reinhard",
+    "nachname": "Mayer",
+    "jahrgang": 1973,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 35.37,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Frederik",
@@ -31936,6 +32200,20 @@
     "letzterWettkampf": "2026-07-11"
   },
   {
+    "vorname": "Leni",
+    "nachname": "Morsbach",
+    "jahrgang": 2013,
+    "vereine": [
+      "Haaner Turnerbund 1890 e.V."
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 35.86,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Joe",
     "nachname": "Moscato",
     "jahrgang": null,
@@ -32527,14 +32805,15 @@
     "nachname": "Muth",
     "jahrgang": 2012,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 35.49,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 36.68,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Gurkan",
@@ -33567,6 +33846,20 @@
     "letzterWettkampf": "2026-05-01"
   },
   {
+    "vorname": "Liam",
+    "nachname": "Nix",
+    "jahrgang": 2016,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "n",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 22.695,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Pascal",
     "nachname": "Noack",
     "jahrgang": null,
@@ -34423,10 +34716,10 @@
     ],
     "nationen": [],
     "datei": "o",
-    "anzahl": 2,
-    "wettkaempfe": 1,
+    "anzahl": 4,
+    "wettkaempfe": 2,
     "bestGesamt": 28.98,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Emilia",
@@ -34976,6 +35269,20 @@
     "letzterWettkampf": "2024-03-22"
   },
   {
+    "vorname": "Christina",
+    "nachname": "Overdick",
+    "jahrgang": 2017,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "o",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.08,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Taisiia",
     "nachname": "Ovsiienko",
     "jahrgang": 2014,
@@ -35216,6 +35523,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 45.39,
     "letzterWettkampf": "2026-10-09"
+  },
+  {
+    "vorname": "Antonia",
+    "nachname": "Panienski",
+    "jahrgang": 2015,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "p",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.16,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Aaron",
@@ -36803,10 +37124,10 @@
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 7,
-    "wettkaempfe": 3,
+    "anzahl": 9,
+    "wettkaempfe": 4,
     "bestGesamt": 35.81,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Matilda",
@@ -36959,10 +37280,10 @@
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 33.41,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Chiara",
@@ -37159,14 +37480,15 @@
     "nachname": "Ponjavic",
     "jahrgang": 2017,
     "vereine": [
+      "Turnerbund Hassels 1925 e.V.",
       "TB Hassels"
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.195,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 34.37,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Carolina",
@@ -37217,28 +37539,30 @@
     "nachname": "Portilho de Carvalho",
     "jahrgang": 2014,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.745,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 34.06,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lina",
     "nachname": "Portilho de Carvalho",
     "jahrgang": 2017,
     "vereine": [
+      "Haaner Turnerbund 1890 e.V.",
       "HTB"
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 30.545,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 32.97,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Leya",
@@ -37336,14 +37660,15 @@
     "nachname": "Potempa",
     "jahrgang": 2012,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach"
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 36.54,
-    "letzterWettkampf": "2026-04-25"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 37.44,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Max",
@@ -38873,14 +39198,15 @@
     "nachname": "Reintjes",
     "jahrgang": 2014,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "r",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 33.215,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 34.55,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Ines",
@@ -39257,7 +39583,7 @@
     ],
     "nationen": [],
     "datei": "r",
-    "anzahl": 6,
+    "anzahl": 7,
     "wettkaempfe": 3,
     "bestGesamt": 37.81,
     "letzterWettkampf": "2026-11-28"
@@ -39416,10 +39742,10 @@
     ],
     "nationen": [],
     "datei": "r",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 38.57,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 41.31,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Anna",
@@ -39680,10 +40006,24 @@
     ],
     "nationen": [],
     "datei": "r",
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 24.91,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
+    "vorname": "Liv",
+    "nachname": "Riemer",
+    "jahrgang": null,
+    "vereine": [
+      "TB Ruit 1892 e.V."
+    ],
+    "nationen": [],
+    "datei": "r",
     "anzahl": 2,
     "wettkaempfe": 1,
-    "bestGesamt": 24.91,
-    "letzterWettkampf": "2026-06-21"
+    "bestGesamt": 18.94,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Malia",
@@ -39694,10 +40034,10 @@
     ],
     "nationen": [],
     "datei": "r",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 32.6,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Zachary",
@@ -41139,6 +41479,20 @@
     "letzterWettkampf": "2024-03-22"
   },
   {
+    "vorname": "Johanna",
+    "nachname": "Rybach",
+    "jahrgang": 2017,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "r",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.95,
+    "letzterWettkampf": "2026-11-28"
+  },
+  {
     "vorname": "Oliwia",
     "nachname": "RZONCA",
     "jahrgang": 2012,
@@ -42068,14 +42422,15 @@
     "nachname": "Scharf",
     "jahrgang": 2015,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.305,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.58,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Arthur",
@@ -42159,10 +42514,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 10,
-    "wettkaempfe": 4,
+    "anzahl": 12,
+    "wettkaempfe": 5,
     "bestGesamt": 48.09,
-    "letzterWettkampf": "2026-09-27"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lillien",
@@ -42175,10 +42530,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 24,
-    "wettkaempfe": 8,
+    "anzahl": 26,
+    "wettkaempfe": 9,
     "bestGesamt": 45.46,
-    "letzterWettkampf": "2026-10-03"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "David",
@@ -42753,6 +43108,20 @@
     "wettkaempfe": 4,
     "bestGesamt": 47.45,
     "letzterWettkampf": "2026-10-24"
+  },
+  {
+    "vorname": "Charlene",
+    "nachname": "Schlüpmann",
+    "jahrgang": 2004,
+    "vereine": [
+      "TSV Mannheim"
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 33.21,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Hanna",
@@ -43555,14 +43924,15 @@
     "nachname": "Schodrowski",
     "jahrgang": 2012,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 3,
-    "wettkaempfe": 1,
+    "anzahl": 5,
+    "wettkaempfe": 2,
     "bestGesamt": 34.57,
-    "letzterWettkampf": "2026-06-20"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Connor",
@@ -44176,7 +44546,7 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 4,
+    "anzahl": 5,
     "wettkaempfe": 2,
     "bestGesamt": 33.69,
     "letzterWettkampf": "2026-11-28"
@@ -44190,10 +44560,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 33.75,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Isa",
@@ -44784,15 +45154,15 @@
     "nachname": "Schwarz",
     "jahrgang": 2014,
     "vereine": [
-      "TSV Urdenbach 1894 e. V.",
-      "TSV Urdenbach 1894 e.V."
+      "TSV Urdenbach 1894 e.V.",
+      "TSV Urdenbach 1894 e. V."
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 37.245,
-    "letzterWettkampf": "2026-06-20"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Sofia Caterina",
@@ -46589,10 +46959,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.635,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.74,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Fedor",
@@ -47716,15 +48086,15 @@
     "nachname": "Störmer",
     "jahrgang": 2010,
     "vereine": [
-      "TSV Urdenbach",
-      "TSV Urdenbach 1894 e.V."
+      "TSV Urdenbach 1894 e.V.",
+      "TSV Urdenbach"
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 6,
-    "wettkaempfe": 2,
+    "anzahl": 9,
+    "wettkaempfe": 3,
     "bestGesamt": 41.76,
-    "letzterWettkampf": "2026-07-04"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Tsvetin",
@@ -47876,10 +48246,10 @@
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 6,
-    "wettkaempfe": 3,
+    "anzahl": 8,
+    "wettkaempfe": 4,
     "bestGesamt": 35.67,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Tamara",
@@ -48960,10 +49330,10 @@
     ],
     "nationen": [],
     "datei": "t",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 31.965,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 33.91,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Oskar",
@@ -49441,10 +49811,10 @@
     ],
     "nationen": [],
     "datei": "t",
-    "anzahl": 7,
-    "wettkaempfe": 3,
+    "anzahl": 9,
+    "wettkaempfe": 4,
     "bestGesamt": 36.28,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lisa",
@@ -49890,10 +50260,10 @@
     ],
     "nationen": [],
     "datei": "t",
-    "anzahl": 2,
-    "wettkaempfe": 1,
+    "anzahl": 4,
+    "wettkaempfe": 2,
     "bestGesamt": 34.08,
-    "letzterWettkampf": "2025-06-29"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Erika",
@@ -49919,10 +50289,10 @@
     ],
     "nationen": [],
     "datei": "t",
-    "anzahl": 6,
-    "wettkaempfe": 3,
+    "anzahl": 8,
+    "wettkaempfe": 4,
     "bestGesamt": 35.8,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Isla",
@@ -50161,10 +50531,10 @@
     ],
     "nationen": [],
     "datei": "t",
-    "anzahl": 5,
-    "wettkaempfe": 2,
+    "anzahl": 7,
+    "wettkaempfe": 3,
     "bestGesamt": 35.03,
-    "letzterWettkampf": "2026-10-10"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Alize",
@@ -50291,10 +50661,10 @@
     ],
     "nationen": [],
     "datei": "u",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 34.41,
-    "letzterWettkampf": "2026-02-07"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 36.83,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Feli",
@@ -52359,10 +52729,10 @@
     ],
     "nationen": [],
     "datei": "v",
-    "anzahl": 2,
-    "wettkaempfe": 1,
+    "anzahl": 4,
+    "wettkaempfe": 2,
     "bestGesamt": 17.22,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Onni",
@@ -52661,10 +53031,10 @@
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 7,
-    "wettkaempfe": 3,
+    "anzahl": 9,
+    "wettkaempfe": 4,
     "bestGesamt": 35.93,
-    "letzterWettkampf": "2026-06-21"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Marie",
@@ -52694,6 +53064,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 59.71,
     "letzterWettkampf": "2026-06-26"
+  },
+  {
+    "vorname": "Emma",
+    "nachname": "Wang",
+    "jahrgang": 2017,
+    "vereine": [
+      "TSV Urdenbach 1894 e.V."
+    ],
+    "nationen": [],
+    "datei": "w",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 32.98,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Huahao",
@@ -52968,14 +53352,15 @@
     "nachname": "Weber",
     "jahrgang": 2012,
     "vereine": [
+      "TSV Urdenbach 1894 e.V.",
       "TSV Urdenbach"
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 6,
-    "wettkaempfe": 2,
-    "bestGesamt": 40.03,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 40.17,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Marie",
@@ -53102,6 +53487,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 22.8,
     "letzterWettkampf": "2026-05-16"
+  },
+  {
+    "vorname": "Amy",
+    "nachname": "Weinands",
+    "jahrgang": 2013,
+    "vereine": [
+      "SV 1930 Rosellen e.V."
+    ],
+    "nationen": [],
+    "datei": "w",
+    "anzahl": 3,
+    "wettkaempfe": 1,
+    "bestGesamt": 36.55,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Isabella",
@@ -53636,14 +54035,15 @@
     "nachname": "Wewer",
     "jahrgang": 2013,
     "vereine": [
+      "TV 1905 Unterbach e.V.",
       "Turnverein 1905 Unterbach e.V."
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 2,
-    "wettkaempfe": 1,
+    "anzahl": 5,
+    "wettkaempfe": 2,
     "bestGesamt": 31.54,
-    "letzterWettkampf": "2026-06-20"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Amelia",
@@ -53720,14 +54120,15 @@
     "nachname": "Wiegmann",
     "jahrgang": 2016,
     "vereine": [
+      "TV 1905 Unterbach e.V.",
       "Turnverein 1905 Unterbach e.V."
     ],
     "nationen": [],
     "datei": "w",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 33.645,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 8,
+    "wettkaempfe": 3,
+    "bestGesamt": 35.9,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Lara Sofie",
@@ -55187,14 +55588,15 @@
     "nachname": "Zach",
     "jahrgang": 2013,
     "vereine": [
+      "TV 1905 Unterbach e.V.",
       "Turnverein 1905 Unterbach e.V."
     ],
     "nationen": [],
     "datei": "z",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 36.345,
-    "letzterWettkampf": "2026-06-20"
+    "anzahl": 6,
+    "wettkaempfe": 2,
+    "bestGesamt": 37.52,
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Leni",
@@ -55432,16 +55834,16 @@
     "nachname": "Zeimer",
     "jahrgang": 2015,
     "vereine": [
-      "TSV Mannheim von 1846 e.V.",
       "TSV Mannheim",
+      "TSV Mannheim von 1846 e.V.",
       "BW, Badischer Turner-Bund e.V."
     ],
     "nationen": [],
     "datei": "z",
-    "anzahl": 28,
-    "wettkaempfe": 10,
+    "anzahl": 30,
+    "wettkaempfe": 11,
     "bestGesamt": 39.97,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-11-28"
   },
   {
     "vorname": "Ronja",
