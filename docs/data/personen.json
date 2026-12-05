@@ -695,14 +695,15 @@
     "nachname": "Albuschat",
     "jahrgang": 2013,
     "vereine": [
+      "ATV Hückeswagen 1850 e.V.",
       "ATV von 1850 Hückeswagen e.V"
     ],
     "nationen": [],
     "datei": "a",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 35.48,
-    "letzterWettkampf": "2026-06-13"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 40.62,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Liam",
@@ -2604,6 +2605,20 @@
     "wettkaempfe": 3,
     "bestGesamt": 40.955,
     "letzterWettkampf": "2026-05-16"
+  },
+  {
+    "vorname": "Kadiatou",
+    "nachname": "Barry",
+    "jahrgang": 2019,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "b",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 30.41,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Fiete",
@@ -6615,14 +6630,15 @@
     "nachname": "Büsen",
     "jahrgang": 2015,
     "vereine": [
+      "ATV Hückeswagen 1850 e.V.",
       "ATV von 1850 Hückeswagen e.V"
     ],
     "nationen": [],
     "datei": "b",
-    "anzahl": 3,
-    "wettkaempfe": 1,
-    "bestGesamt": 36.565,
-    "letzterWettkampf": "2026-06-13"
+    "anzahl": 5,
+    "wettkaempfe": 2,
+    "bestGesamt": 40.81,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "George",
@@ -12704,16 +12720,16 @@
     "nachname": "Findeisen",
     "jahrgang": 2017,
     "vereine": [
-      "ATV v.1850 Hückeswagen",
       "ATV Hückeswagen 1850 e.V.",
+      "ATV v.1850 Hückeswagen",
       "ATV Hückeswagen e.V."
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 12,
-    "wettkaempfe": 5,
-    "bestGesamt": 38.4,
-    "letzterWettkampf": "2026-10-24"
+    "anzahl": 14,
+    "wettkaempfe": 6,
+    "bestGesamt": 39.606,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mikka",
@@ -12969,10 +12985,10 @@
     ],
     "nationen": [],
     "datei": "f",
-    "anzahl": 14,
-    "wettkaempfe": 5,
-    "bestGesamt": 38.2,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 16,
+    "wettkaempfe": 6,
+    "bestGesamt": 40.64,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Marie",
@@ -14500,10 +14516,10 @@
     ],
     "nationen": [],
     "datei": "g",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 37.515,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 7,
+    "wettkaempfe": 3,
+    "bestGesamt": 39.96,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Tom",
@@ -16610,10 +16626,10 @@
     ],
     "nationen": [],
     "datei": "g",
-    "anzahl": 4,
-    "wettkaempfe": 2,
-    "bestGesamt": 27.3,
-    "letzterWettkampf": "2026-02-07"
+    "anzahl": 6,
+    "wettkaempfe": 3,
+    "bestGesamt": 34.58,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Anna",
@@ -18224,6 +18240,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 35.75,
     "letzterWettkampf": "2026-09-20"
+  },
+  {
+    "vorname": "Miriam",
+    "nachname": "Heistermann",
+    "jahrgang": 2016,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "h",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 35.56,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Lucia Zoe",
@@ -23048,18 +23078,18 @@
     "nachname": "Khankishiyev",
     "jahrgang": 2011,
     "vereine": [
-      "ATV v.1850 Hückeswagen",
       "ATV Hückeswagen 1850 e.V.",
+      "ATV v.1850 Hückeswagen",
       "NW, Rheinischer TB",
       "ATV Hückeswagen e.V.",
       "ATV Hückeswagen"
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 16,
-    "wettkaempfe": 7,
-    "bestGesamt": 41.42,
-    "letzterWettkampf": "2026-10-24"
+    "anzahl": 18,
+    "wettkaempfe": 8,
+    "bestGesamt": 48.14,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Minara",
@@ -23070,10 +23100,10 @@
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 35.47,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 7,
+    "wettkaempfe": 3,
+    "bestGesamt": 39.68,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mirshokhid",
@@ -23128,10 +23158,10 @@
     ],
     "nationen": [],
     "datei": "k",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 41.8,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 7,
+    "wettkaempfe": 3,
+    "bestGesamt": 42.46,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Elly",
@@ -24742,6 +24772,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 39.41,
     "letzterWettkampf": "2026-09-20"
+  },
+  {
+    "vorname": "Cabriena",
+    "nachname": "Kose",
+    "jahrgang": 1992,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "k",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 40.24,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mirela",
@@ -26419,6 +26463,20 @@
     "letzterWettkampf": "2026-09-26"
   },
   {
+    "vorname": "Vincent",
+    "nachname": "Lange",
+    "jahrgang": 2022,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "l",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 31.07,
+    "letzterWettkampf": "2026-12-05"
+  },
+  {
     "vorname": "Lilian",
     "nachname": "Langer",
     "jahrgang": null,
@@ -27693,6 +27751,20 @@
     "letzterWettkampf": "2026-07-10"
   },
   {
+    "vorname": "Elia",
+    "nachname": "Lill",
+    "jahrgang": 2020,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "l",
+    "anzahl": 1,
+    "wettkaempfe": 1,
+    "bestGesamt": 34.31,
+    "letzterWettkampf": "2026-12-05"
+  },
+  {
     "vorname": "Gabriel",
     "nachname": "LIMA",
     "jahrgang": 2013,
@@ -28272,6 +28344,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 26.9,
     "letzterWettkampf": "2024-09-28"
+  },
+  {
+    "vorname": "Malou",
+    "nachname": "Lohmann",
+    "jahrgang": 2022,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "l",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 33.05,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mathilda",
@@ -29028,10 +29114,10 @@
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 8,
-    "wettkaempfe": 4,
+    "anzahl": 10,
+    "wettkaempfe": 5,
     "bestGesamt": 39.21,
-    "letzterWettkampf": "2026-07-04"
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Melaniia",
@@ -31031,10 +31117,10 @@
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 2,
-    "wettkaempfe": 1,
-    "bestGesamt": 32.89,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 4,
+    "wettkaempfe": 2,
+    "bestGesamt": 39.64,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Nelly",
@@ -31060,10 +31146,10 @@
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 37.7,
-    "letzterWettkampf": "2026-02-07"
+    "anzahl": 7,
+    "wettkaempfe": 3,
+    "bestGesamt": 39.28,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Stella",
@@ -31075,10 +31161,10 @@
     ],
     "nationen": [],
     "datei": "m",
-    "anzahl": 5,
-    "wettkaempfe": 2,
-    "bestGesamt": 37.83,
-    "letzterWettkampf": "2026-02-07"
+    "anzahl": 7,
+    "wettkaempfe": 3,
+    "bestGesamt": 41.1,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Louise",
@@ -32254,6 +32340,20 @@
     "wettkaempfe": 1,
     "bestGesamt": 11.9,
     "letzterWettkampf": "2025-11-29"
+  },
+  {
+    "vorname": "Caterina",
+    "nachname": "Motte de Sousa",
+    "jahrgang": 2023,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "m",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 24.19,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Francisco",
@@ -33554,10 +33654,10 @@
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 8,
-    "wettkaempfe": 3,
+    "anzahl": 10,
+    "wettkaempfe": 4,
     "bestGesamt": 45.4,
-    "letzterWettkampf": "2026-07-04"
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Josephine",
@@ -34443,10 +34543,10 @@
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 4,
-    "wettkaempfe": 2,
+    "anzahl": 6,
+    "wettkaempfe": 3,
     "bestGesamt": 43.96,
-    "letzterWettkampf": "2026-02-07"
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Stella",
@@ -34458,10 +34558,10 @@
     ],
     "nationen": [],
     "datei": "n",
-    "anzahl": 8,
-    "wettkaempfe": 4,
-    "bestGesamt": 33.72,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 10,
+    "wettkaempfe": 5,
+    "bestGesamt": 38.78,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Shai",
@@ -34736,6 +34836,20 @@
     "letzterWettkampf": "2026-06-20"
   },
   {
+    "vorname": "Ida",
+    "nachname": "Offermann",
+    "jahrgang": 2016,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "o",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 40.28,
+    "letzterWettkampf": "2026-12-05"
+  },
+  {
     "vorname": "Ida Jasmin",
     "nachname": "Offermann",
     "jahrgang": 2016,
@@ -34759,10 +34873,10 @@
     ],
     "nationen": [],
     "datei": "o",
-    "anzahl": 8,
-    "wettkaempfe": 3,
-    "bestGesamt": 36.42,
-    "letzterWettkampf": "2026-03-07"
+    "anzahl": 10,
+    "wettkaempfe": 4,
+    "bestGesamt": 41.12,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mira Sophie",
@@ -35563,10 +35677,10 @@
     ],
     "nationen": [],
     "datei": "p",
-    "anzahl": 10,
-    "wettkaempfe": 4,
-    "bestGesamt": 37.96,
-    "letzterWettkampf": "2026-07-04"
+    "anzahl": 12,
+    "wettkaempfe": 5,
+    "bestGesamt": 45.73,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Maja",
@@ -43582,16 +43696,17 @@
     "nachname": "Schmitz",
     "jahrgang": 2007,
     "vereine": [
+      "ATV Hückeswagen 1850 e.V.",
       "ATV v.1850 Hückeswagen",
       "ATV Hückeswagen e.V.",
       "ATV Hückeswagen"
     ],
     "nationen": [],
     "datei": "s",
-    "anzahl": 8,
-    "wettkaempfe": 3,
+    "anzahl": 10,
+    "wettkaempfe": 4,
     "bestGesamt": 46.91,
-    "letzterWettkampf": "2026-10-24"
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Emilia",
@@ -45629,6 +45744,20 @@
     "letzterWettkampf": "2026-11-28"
   },
   {
+    "vorname": "Ida",
+    "nachname": "Serafin",
+    "jahrgang": 2015,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 37.69,
+    "letzterWettkampf": "2026-12-05"
+  },
+  {
     "vorname": "Diana",
     "nachname": "Sersniov",
     "jahrgang": 2011,
@@ -47093,6 +47222,34 @@
     "wettkaempfe": 1,
     "bestGesamt": 52.72,
     "letzterWettkampf": "2024-03-22"
+  },
+  {
+    "vorname": "Aurora",
+    "nachname": "Spe",
+    "jahrgang": 2022,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 29.12,
+    "letzterWettkampf": "2026-12-05"
+  },
+  {
+    "vorname": "Nilay",
+    "nachname": "Spe",
+    "jahrgang": 2023,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "s",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 19.5,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Tamina",
@@ -50739,6 +50896,20 @@
     "wettkaempfe": 3,
     "bestGesamt": 51.24,
     "letzterWettkampf": "2026-11-12"
+  },
+  {
+    "vorname": "Luisa",
+    "nachname": "Ullrich",
+    "jahrgang": 2014,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "u",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 36.95,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Mara",
@@ -54777,6 +54948,20 @@
     "wettkaempfe": 2,
     "bestGesamt": 37.475,
     "letzterWettkampf": "2026-02-14"
+  },
+  {
+    "vorname": "Jolien",
+    "nachname": "Woitkus",
+    "jahrgang": 2014,
+    "vereine": [
+      "ATV Hückeswagen 1850 e.V."
+    ],
+    "nationen": [],
+    "datei": "w",
+    "anzahl": 2,
+    "wettkaempfe": 1,
+    "bestGesamt": 38.94,
+    "letzterWettkampf": "2026-12-05"
   },
   {
     "vorname": "Dominik",
