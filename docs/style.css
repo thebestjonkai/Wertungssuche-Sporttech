@@ -1028,46 +1028,59 @@ thead th.trenner { border-left-color: var(--schrift-3); }
 
 /* Das Panel sitzt über den Ergebnissen, nicht darunter wie "nachladen". */
 .markierung { margin-top: 0; margin-bottom: 1.5rem; }
-.markierung-inhalt { max-width: 44rem; }
+.markierung-inhalt { max-width: 48rem; }
 
-/* Raster: links der Bereich, rechts fünf Felder für D, E, T, H, Gesamt. */
-.markierung-raster {
+/* Zwei Karten nebeneinander, auf schmalen Bildschirmen untereinander. */
+.markierung-kriterien {
   display: grid;
-  grid-template-columns: 5.5rem repeat(5, minmax(0, 1fr));
-  gap: .45rem .6rem;
-  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: .9rem;
 }
-.raster-kopf { margin-bottom: 0; }
-.raster-bereich {
+.kriterium {
+  margin: 0;
+  min-width: 0;
+  padding: .75rem .9rem .85rem;
+  border: 1px solid var(--linie);
+  border-radius: 10px;
+  background: var(--flaeche-2);
+}
+.kriterium-titel {
+  padding: 0 .3rem;
   font-size: .8125rem;
-  font-weight: 600;
-  color: var(--schrift-2);
+  font-weight: 650;
 }
-/* "Alle" gilt überall - etwas abgesetzt von den drei Bereichen darunter. */
-.raster-alle { color: var(--schrift); }
-.markierung-raster .raster-alle,
-.markierung-raster .raster-alle ~ input:nth-of-type(-n+5) { margin-bottom: .4rem; }
-.markierung-raster .feld-klein {
+.kriterium-felder {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 .45rem;
+  /* "Gesamt ab" bricht in schmalen Spalten um - die Felder bleiben trotzdem
+     auf einer Linie. */
+  align-items: end;
+}
+.kriterium-felder .feld-block { margin-bottom: .6rem; }
+.kriterium-felder .feld-klein {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
-  padding: .45rem .5rem;
+  background: var(--flaeche);
+  padding: .45rem .4rem;
   min-width: 0;
 }
-/* Geerbter Wert aus "Alle" als Platzhalter: blass und schräg, damit er
-   nicht wie ein eingetragener Wert aussieht. */
-.markierung-raster .feld-klein::placeholder {
-  color: var(--schrift-3);
-  font-style: italic;
-  opacity: .8;
+.kriterium-bereiche {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3rem 1rem;
 }
-/* Auf dem Handy steht der Bereich als Überschrift über seinen fünf Feldern. */
-@media (max-width: 560px) {
-  .markierung-raster { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem .4rem; }
-  .raster-ecke { display: none; }
-  .raster-bereich { grid-column: 1 / -1; margin-top: .4rem; }
-  .markierung-raster .raster-alle ~ input:nth-of-type(-n+5) { margin-bottom: 0; }
-  .markierung-raster .feld-klein { font-size: .8125rem; padding: .4rem .35rem; }
+.kriterium-bereiche .feld-titel { width: 100%; margin-bottom: 0; }
+.haken {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font-size: .8125rem;
+  color: var(--schrift-2);
+  cursor: pointer;
 }
+.haken input { accent-color: var(--erreicht); width: 1rem; height: 1rem; margin: 0; }
 .markierung-regel { margin-top: .9rem; margin-bottom: .6rem; }
 .feld-klein[aria-invalid="true"] { border-color: var(--n-abzug); }
 .markierung .alle-knopf { margin-left: 0; }

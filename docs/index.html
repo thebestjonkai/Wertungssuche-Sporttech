@@ -97,16 +97,14 @@
 
     <div class="nachladen-inhalt markierung-inhalt">
       <p class="nachladen-text">
-        Grenzen eintragen – jede Wertung, die die Grenze erreicht oder
-        übertrifft, wird in den Tabellen grün markiert. Die Zeile
-        <strong>Alle</strong> gilt für jede Übung. Ein Wert bei Übung&nbsp;1,
-        Übung&nbsp;2 oder Finale ersetzt dort den Wert aus „Alle“. Leere Felder
-        werden nicht geprüft.
+        Zwei Kriterien mit je eigenen Grenzen. Per Häkchen legst du fest, für
+        welche Übungen ein Kriterium gilt. Jede Wertung, die die Grenze eines
+        passenden Kriteriums erreicht oder übertrifft, wird in den Tabellen
+        grün markiert. Leere Felder werden nicht geprüft.
       </p>
 
-      <!-- Die Felder baut app.js (markierungStarten), eine Zeile je Bereich. -->
-      <div class="markierung-raster" id="markierungRaster"
-           role="group" aria-label="Grenzen je Übung und Teilnote"></div>
+      <!-- Die Kriterien baut app.js (markierungStarten). -->
+      <div class="markierung-kriterien" id="markierungKriterien"></div>
 
       <p class="nachladen-fuss markierung-regel">
         Übung&nbsp;1 und Übung&nbsp;2 sind die Übungen der Qualifikation.
@@ -117,7 +115,7 @@
       <p id="markierungHinweis" class="nachladen-hinweis" role="status" aria-live="polite"></p>
 
       <button type="button" id="markierungLeeren" class="alle-knopf">
-        Alle Grenzen löschen
+        Kriterien zurücksetzen
       </button>
     </div>
   </details>
