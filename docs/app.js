@@ -370,12 +370,12 @@ function tabelleBauen(zeilen) {
     tr.appendChild(zelle(platzKlasse, 'Platz',
       w.platz ? F_GANZ.format(w.platz) + '.' : '–'));
 
-    tr.appendChild(zelle(zahlKlasse(w.d) + ' trenner', 'D', zahl(w.d, F_DREI)));
-    tr.appendChild(zelle(zahlKlasse(w.e), 'E', zahl(w.e, F_DREI)));
-    tr.appendChild(zelle(zahlKlasse(w.t), 'T', zahl(w.t, F_T)));
-    tr.appendChild(zelle(zahlKlasse(w.h), 'H', zahl(w.h, F_ZWEI)));
+    tr.appendChild(wertZelle(zahlKlasse(w.d) + ' trenner', 'D', w, 'd', F_DREI));
+    tr.appendChild(wertZelle(zahlKlasse(w.e), 'E', w, 'e', F_DREI));
+    tr.appendChild(wertZelle(zahlKlasse(w.t), 'T', w, 't', F_T));
+    tr.appendChild(wertZelle(zahlKlasse(w.h), 'H', w, 'h', F_ZWEI));
     tr.appendChild(zelle(zahlKlasse(w.abzug), 'Penalty', zahl(w.abzug, F_EINE)));
-    tr.appendChild(zelle('gesamt-zelle trenner', 'Gesamt', zahl(w.gesamt, F_DREI)));
+    tr.appendChild(wertZelle('gesamt-zelle trenner', 'Gesamt', w, 'gesamt', F_DREI));
 
     const td = el('td', 'link-zelle trenner');
     td.setAttribute('data-spalte', 'Quelle');
@@ -433,6 +433,22 @@ function jahresBand(jahr) {
   td.appendChild(el('span', 'jahr-zahl', jahr));
   tr.appendChild(td);
   return tr;
+}
+
+/**
+ * Eine Zelle mit einem Wert, der markiert werden kann (D, E, T, H, Gesamt).
+ * Der Rohwert steht im data-Attribut, damit markierungenAnwenden() die
+ * Markierung später ändern kann, ohne die Tabelle neu zu bauen.
+ */
+function wertZelle(klasse, spalte, w, feld, format) {
+  const td = zelle(klasse, spalte, zahl(w[feld], format));
+  const wert = w[feld];
+  if (wert !== null && wert !== undefined) {
+    td.dataset.feld = feld;
+    td.dataset.wert = String(wert);
+    zelleMarkieren(td);
+  }
+  return td;
 }
 
 function zahlKlasse(wert) {
@@ -782,10 +798,126 @@ function themaStarten() {
   });
 }
 
+/* ------------------------------------------------------------ Markierungen */
+
+/**
+ * Grenzen, ab denen eine Wertung grün markiert wird. null = nicht prüfen.
+ * Gespeichert im Browser, damit sie beim nächsten Besuch noch gelten.
+ */
+const MARKIERUNG_SPEICHER = 'wertungssuche.markierung';
+const MARKIER_FELDER = ['d', 'e', 't', 'h', 'gesamt'];
+const MARKIER_NAMEN = { d: 'D', e: 'E', t: 'T', h: 'H', gesamt: 'Gesamt' };
+const grenzen = { d: null, e: null, t: null, h: null, gesamt: null };
+
+/**
+ * Vergleich auf Tausendstel gerundet: 15.3 ist in der Gleitkommadarstellung
+ * mitunter 15.299999… und würde eine Grenze von 15,3 sonst knapp verfehlen.
+ */
+function erreicht(wert, grenze) {
+  return Math.round(wert * 1000) >= Math.round(grenze * 1000);
+}
+
+function zelleMarkieren(td) {
+  const grenze = grenzen[td.dataset.feld];
+  const treffer = grenze !== null && grenze !== undefined
+    && erreicht(Number(td.dataset.wert), grenze);
+  td.classList.toggle('erreicht', treffer);
+  if (treffer) {
+    td.title = MARKIER_NAMEN[td.dataset.feld] + ' erreicht die Grenze von '
+      + F_DREI.format(grenze);
+  } else {
+    td.removeAttribute('title');
+  }
+}
+
+function markierungenAnwenden() {
+  for (const td of document.querySelectorAll('td[data-feld]')) {
+    zelleMarkieren(td);
+  }
+}
+
+/** "10,5" und "10.5" sind beides 10,5. Leer ist null, Unsinn ist NaN. */
+function grenzeLesen(text) {
+  const t = String(text || '').trim().replace(',', '.');
+  if (t === '') return null;
+  if (!/^\d+(\.\d*)?$|^\.\d+$/.test(t)) return NaN;
+  return Number(t);
+}
+
+function markierungStandZeigen() {
+  const aktiv = MARKIER_FELDER
+    .filter(f => grenzen[f] !== null)
+    .map(f => MARKIER_NAMEN[f] + ' ≥ ' + F_DREI.format(grenzen[f]));
+  document.getElementById('markierungStand').textContent = aktiv.length
+    ? 'Grün markiert: ' + aktiv.join(' · ')
+    : 'Keine Kriterien eingestellt.';
+}
+
+function markierungSpeichern() {
+  try {
+    localStorage.setItem(MARKIERUNG_SPEICHER, JSON.stringify(grenzen));
+  } catch (e) { /* Privatmodus: gilt dann nur bis zum Neuladen */ }
+}
+
+function markierungStarten() {
+  const felder = document.querySelectorAll('[data-grenze]');
+  const hinweis = document.getElementById('markierungHinweis');
+
+  try {
+    const gespeichert = JSON.parse(localStorage.getItem(MARKIERUNG_SPEICHER) || '{}');
+    for (const f of MARKIER_FELDER) {
+      if (typeof gespeichert[f] === 'number' && isFinite(gespeichert[f])) {
+        grenzen[f] = gespeichert[f];
+      }
+    }
+  } catch (e) { /* kaputt oder gesperrt: ohne Grenzen anfangen */ }
+
+  for (const feld of felder) {
+    const name = feld.dataset.grenze;
+    if (grenzen[name] !== null) {
+      feld.value = F_DREI.format(grenzen[name]).replace(/\./g, '');
+    }
+
+    feld.addEventListener('input', () => {
+      const wert = grenzeLesen(feld.value);
+      const ungueltig = Number.isNaN(wert);
+      feld.setAttribute('aria-invalid', ungueltig ? 'true' : 'false');
+
+      const falsche = [...felder].filter(f => f.getAttribute('aria-invalid') === 'true');
+      hinweis.textContent = falsche.length
+        ? 'Bitte nur Zahlen eintragen, zum Beispiel 15,5.'
+        : '';
+      hinweis.className = 'nachladen-hinweis' + (falsche.length ? ' fehler' : '');
+
+      if (ungueltig) return; // die alte Grenze gilt weiter
+      grenzen[name] = wert;
+      markierungSpeichern();
+      markierungStandZeigen();
+      markierungenAnwenden();
+    });
+  }
+
+  document.getElementById('markierungLeeren').addEventListener('click', () => {
+    for (const feld of felder) {
+      feld.value = '';
+      feld.setAttribute('aria-invalid', 'false');
+    }
+    for (const f of MARKIER_FELDER) grenzen[f] = null;
+    hinweis.textContent = '';
+    hinweis.className = 'nachladen-hinweis';
+    markierungSpeichern();
+    markierungStandZeigen();
+    markierungenAnwenden();
+  });
+
+  markierungStandZeigen();
+}
+
 /* ----------------------------------------------------------------- Starten */
 
 async function starten() {
   themaStarten();
+  markierungStarten();
 
   knoten.feld.disabled = true;
   zustandZeigen('<p class="punkte">Daten werden geladen</p>');
