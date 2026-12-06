@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-05T11:29:45Z",
+  "aktualisiert": "2026-12-06T11:21:08Z",
   "events": {
     "01a1be6a-b476-781a-a380-de9079956fde": {
       "name": "3rd Trampoline & Tumbling Junior World Championships and 32nd World Age Group Competitions",
@@ -19,9 +19,9 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-12-04T08:52:30.253064Z",
-      "wertungen": 63
+      "wertungen": 76
     },
     "03afebf7-8a57-4ba2-4940-72a51e677747": {
       "name": "25. Barmstedt Cup 2026",
@@ -44,7 +44,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-19T09:00:46.534548Z",
       "wertungen": 151
     },
@@ -177,7 +177,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-17T16:32:11.660724Z",
       "wertungen": 0
     },
@@ -298,7 +298,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-28T07:26:10.46679Z",
       "wertungen": 42
     },
@@ -424,7 +424,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-28T17:16:59.702928Z",
       "wertungen": 65
     },
@@ -449,7 +449,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-10-20T12:19:07.332879Z",
       "wertungen": 0
     },
@@ -512,7 +512,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-08T12:05:53.740023Z",
       "wertungen": 0
     },
@@ -537,7 +537,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-28T11:24:45.273194Z",
       "wertungen": 0
     },
@@ -1164,7 +1164,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-28T11:22:24.694157Z",
       "wertungen": 0
     },
@@ -1228,7 +1228,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-25T14:08:50.661495Z",
       "wertungen": 88
     },
@@ -1302,7 +1302,7 @@
       "land": 276,
       "status": "offen",
       "manuell": false,
-      "zuletztGeladen": "2026-12-05",
+      "zuletztGeladen": "2026-12-06",
       "standSporttech": "2026-11-28T11:24:46.130592Z",
       "wertungen": 0
     },
