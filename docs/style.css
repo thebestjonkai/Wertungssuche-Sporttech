@@ -1030,18 +1030,45 @@ thead th.trenner { border-left-color: var(--schrift-3); }
 .markierung { margin-top: 0; margin-bottom: 1.5rem; }
 .markierung-inhalt { max-width: 44rem; }
 
-.markierung-felder {
+/* Raster: links der Bereich, rechts fünf Felder für D, E, T, H, Gesamt. */
+.markierung-raster {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0 .75rem;
+  grid-template-columns: 5.5rem repeat(5, minmax(0, 1fr));
+  gap: .45rem .6rem;
+  align-items: center;
 }
-@media (max-width: 560px) {
-  .markierung-felder { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.raster-kopf { margin-bottom: 0; }
+.raster-bereich {
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--schrift-2);
 }
-.markierung-felder .feld-klein {
+/* "Alle" gilt überall - etwas abgesetzt von den drei Bereichen darunter. */
+.raster-alle { color: var(--schrift); }
+.markierung-raster .raster-alle,
+.markierung-raster .raster-alle ~ input:nth-of-type(-n+5) { margin-bottom: .4rem; }
+.markierung-raster .feld-klein {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
+  padding: .45rem .5rem;
+  min-width: 0;
 }
+/* Geerbter Wert aus "Alle" als Platzhalter: blass und schräg, damit er
+   nicht wie ein eingetragener Wert aussieht. */
+.markierung-raster .feld-klein::placeholder {
+  color: var(--schrift-3);
+  font-style: italic;
+  opacity: .8;
+}
+/* Auf dem Handy steht der Bereich als Überschrift über seinen fünf Feldern. */
+@media (max-width: 560px) {
+  .markierung-raster { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem .4rem; }
+  .raster-ecke { display: none; }
+  .raster-bereich { grid-column: 1 / -1; margin-top: .4rem; }
+  .markierung-raster .raster-alle ~ input:nth-of-type(-n+5) { margin-bottom: 0; }
+  .markierung-raster .feld-klein { font-size: .8125rem; padding: .4rem .35rem; }
+}
+.markierung-regel { margin-top: .9rem; margin-bottom: .6rem; }
 .feld-klein[aria-invalid="true"] { border-color: var(--n-abzug); }
 .markierung .alle-knopf { margin-left: 0; }
 

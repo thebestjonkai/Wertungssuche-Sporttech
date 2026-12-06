@@ -446,6 +446,7 @@ function wertZelle(klasse, spalte, w, feld, format) {
   if (wert !== null && wert !== undefined) {
     td.dataset.feld = feld;
     td.dataset.wert = String(wert);
+    td.dataset.bereich = bereichVon(w);
     zelleMarkieren(td);
   }
   return td;
@@ -801,13 +802,51 @@ function themaStarten() {
 /* ------------------------------------------------------------ Markierungen */
 
 /**
- * Grenzen, ab denen eine Wertung grün markiert wird. null = nicht prüfen.
- * Gespeichert im Browser, damit sie beim nächsten Besuch noch gelten.
+ * Grenzen, ab denen eine Wertung grün markiert wird.
+ *
+ * Es gibt vier Sätze von Grenzen: "alle" gilt für jede Übung, die drei
+ * übrigen nur für ihren Bereich. Ist im Bereich ein Feld gesetzt, ersetzt es
+ * dort das Feld aus "alle" - so kann man etwa D ab 10 für alles verlangen,
+ * im Finale aber D ab 12. null heißt: nicht gesetzt.
+ *
+ * Gespeichert im Browser, damit die Grenzen beim nächsten Besuch noch gelten.
  */
 const MARKIERUNG_SPEICHER = 'wertungssuche.markierung';
 const MARKIER_FELDER = ['d', 'e', 't', 'h', 'gesamt'];
 const MARKIER_NAMEN = { d: 'D', e: 'E', t: 'T', h: 'H', gesamt: 'Gesamt' };
-const grenzen = { d: null, e: null, t: null, h: null, gesamt: null };
+const BEREICHE = ['alle', 'u1', 'u2', 'finale'];
+const BEREICH_NAMEN = { alle: 'Alle', u1: 'Übung 1', u2: 'Übung 2', finale: 'Finale' };
+
+function leereGrenzen() {
+  return { d: null, e: null, t: null, h: null, gesamt: null };
+}
+const grenzen = {
+  alle: leereGrenzen(), u1: leereGrenzen(), u2: leereGrenzen(), finale: leereGrenzen()
+};
+
+/**
+ * In welchen Bereich eine Übung gehört.
+ *
+ * Übung 1 und 2 sind die Übungen der Qualifikation, nach ihrer Nummer. Bei
+ * drei oder vier Qualifikationsübungen zählen die späteren zu Übung 2.
+ * Alles nach der Qualifikation ist "finale": Finale, Halbfinale, Team-Finale
+ * und Qualifikation II (bei der WAGC der zweite Durchgang, also ebenfalls
+ * eine Kür nach der Qualifikation).
+ */
+function bereichVon(w) {
+  const durchgang = normalisieren(w.durchgang);
+  if (durchgang === 'qualifikation') {
+    return (w.uebung || 1) <= 1 ? 'u1' : 'u2';
+  }
+  return 'finale';
+}
+
+/** Die Grenze, die für ein Feld in einem Bereich gilt, oder null. */
+function geltendeGrenze(bereich, feld) {
+  const eigene = grenzen[bereich] && grenzen[bereich][feld];
+  if (eigene !== null && eigene !== undefined) return eigene;
+  return grenzen.alle[feld];
+}
 
 /**
  * Vergleich auf Tausendstel gerundet: 15.3 ist in der Gleitkommadarstellung
@@ -818,13 +857,13 @@ function erreicht(wert, grenze) {
 }
 
 function zelleMarkieren(td) {
-  const grenze = grenzen[td.dataset.feld];
+  const grenze = geltendeGrenze(td.dataset.bereich, td.dataset.feld);
   const treffer = grenze !== null && grenze !== undefined
     && erreicht(Number(td.dataset.wert), grenze);
   td.classList.toggle('erreicht', treffer);
   if (treffer) {
     td.title = MARKIER_NAMEN[td.dataset.feld] + ' erreicht die Grenze von '
-      + F_DREI.format(grenze);
+      + F_DREI.format(grenze) + ' (' + BEREICH_NAMEN[td.dataset.bereich] + ')';
   } else {
     td.removeAttribute('title');
   }
@@ -844,13 +883,34 @@ function grenzeLesen(text) {
   return Number(t);
 }
 
+function grenzeAnzeigen(wert) {
+  return F_DREI.format(wert).replace(/\./g, '');
+}
+
+/** Die Zusammenfassung in der zugeklappten Zeile. */
 function markierungStandZeigen() {
-  const aktiv = MARKIER_FELDER
-    .filter(f => grenzen[f] !== null)
-    .map(f => MARKIER_NAMEN[f] + ' ≥ ' + F_DREI.format(grenzen[f]));
-  document.getElementById('markierungStand').textContent = aktiv.length
-    ? 'Grün markiert: ' + aktiv.join(' · ')
+  const teile = [];
+  for (const b of BEREICHE) {
+    const aktiv = MARKIER_FELDER
+      .filter(f => grenzen[b][f] !== null)
+      .map(f => MARKIER_NAMEN[f] + ' ≥ ' + grenzeAnzeigen(grenzen[b][f]));
+    if (aktiv.length) teile.push(BEREICH_NAMEN[b] + ': ' + aktiv.join(', '));
+  }
+  document.getElementById('markierungStand').textContent = teile.length
+    ? 'Grün markiert – ' + teile.join(' · ')
     : 'Keine Kriterien eingestellt.';
+}
+
+/**
+ * In den Bereichszeilen zeigt ein leeres Feld als Platzhalter, welcher Wert
+ * aus "Alle" dort gilt - sonst müsste man das im Kopf zusammensetzen.
+ */
+function platzhalterSetzen() {
+  for (const feld of document.querySelectorAll('[data-grenze]')) {
+    if (feld.dataset.bereich === 'alle') continue;
+    const geerbt = grenzen.alle[feld.dataset.grenze];
+    feld.placeholder = geerbt === null ? '' : grenzeAnzeigen(geerbt);
+  }
 }
 
 function markierungSpeichern() {
@@ -859,58 +919,102 @@ function markierungSpeichern() {
   } catch (e) { /* Privatmodus: gilt dann nur bis zum Neuladen */ }
 }
 
-function markierungStarten() {
-  const felder = document.querySelectorAll('[data-grenze]');
-  const hinweis = document.getElementById('markierungHinweis');
-
+function markierungLaden() {
+  let gespeichert;
   try {
-    const gespeichert = JSON.parse(localStorage.getItem(MARKIERUNG_SPEICHER) || '{}');
+    gespeichert = JSON.parse(localStorage.getItem(MARKIERUNG_SPEICHER) || '{}');
+  } catch (e) {
+    return; // kaputt oder gesperrt: ohne Grenzen anfangen
+  }
+  if (!gespeichert || typeof gespeichert !== 'object') return;
+
+  // Die erste Fassung speicherte nur einen Satz Grenzen ohne Bereiche.
+  // Der wird zu "alle".
+  if (MARKIER_FELDER.some(f => f in gespeichert)) {
+    gespeichert = { alle: gespeichert };
+  }
+  for (const b of BEREICHE) {
+    const satz = gespeichert[b] || {};
     for (const f of MARKIER_FELDER) {
-      if (typeof gespeichert[f] === 'number' && isFinite(gespeichert[f])) {
-        grenzen[f] = gespeichert[f];
+      if (typeof satz[f] === 'number' && isFinite(satz[f])) {
+        grenzen[b][f] = satz[f];
       }
     }
-  } catch (e) { /* kaputt oder gesperrt: ohne Grenzen anfangen */ }
-
-  for (const feld of felder) {
-    const name = feld.dataset.grenze;
-    if (grenzen[name] !== null) {
-      feld.value = F_DREI.format(grenzen[name]).replace(/\./g, '');
-    }
-
-    feld.addEventListener('input', () => {
-      const wert = grenzeLesen(feld.value);
-      const ungueltig = Number.isNaN(wert);
-      feld.setAttribute('aria-invalid', ungueltig ? 'true' : 'false');
-
-      const falsche = [...felder].filter(f => f.getAttribute('aria-invalid') === 'true');
-      hinweis.textContent = falsche.length
-        ? 'Bitte nur Zahlen eintragen, zum Beispiel 15,5.'
-        : '';
-      hinweis.className = 'nachladen-hinweis' + (falsche.length ? ' fehler' : '');
-
-      if (ungueltig) return; // die alte Grenze gilt weiter
-      grenzen[name] = wert;
-      markierungSpeichern();
-      markierungStandZeigen();
-      markierungenAnwenden();
-    });
   }
+}
+
+/** Kopfzeile und je Bereich eine Zeile mit fünf Feldern. */
+function markierungRasterBauen(raster) {
+  raster.appendChild(el('span', 'raster-ecke'));
+  for (const f of MARKIER_FELDER) {
+    raster.appendChild(el('span', 'feld-titel raster-kopf', MARKIER_NAMEN[f] + ' ab'));
+  }
+
+  for (const b of BEREICHE) {
+    raster.appendChild(el('span', 'raster-bereich' + (b === 'alle' ? ' raster-alle' : ''),
+      BEREICH_NAMEN[b]));
+    for (const f of MARKIER_FELDER) {
+      const feld = el('input', 'feld-klein');
+      feld.type = 'text';
+      feld.inputMode = 'decimal';
+      feld.autocomplete = 'off';
+      feld.dataset.bereich = b;
+      feld.dataset.grenze = f;
+      feld.setAttribute('aria-label', BEREICH_NAMEN[b] + ', ' + MARKIER_NAMEN[f] + ' ab');
+      if (grenzen[b][f] !== null) feld.value = grenzeAnzeigen(grenzen[b][f]);
+      raster.appendChild(feld);
+    }
+  }
+}
+
+function markierungStarten() {
+  const raster = document.getElementById('markierungRaster');
+  const hinweis = document.getElementById('markierungHinweis');
+
+  markierungLaden();
+  markierungRasterBauen(raster);
+  const felder = [...raster.querySelectorAll('[data-grenze]')];
+
+  const fehlerZeigen = () => {
+    const falsche = felder.some(f => f.getAttribute('aria-invalid') === 'true');
+    hinweis.textContent = falsche ? 'Bitte nur Zahlen eintragen, zum Beispiel 15,5.' : '';
+    hinweis.className = 'nachladen-hinweis' + (falsche ? ' fehler' : '');
+  };
+
+  const allesAuffrischen = () => {
+    markierungSpeichern();
+    markierungStandZeigen();
+    platzhalterSetzen();
+    markierungenAnwenden();
+  };
+
+  // Ein Zuhörer für das ganze Raster statt zwanzig einzelne.
+  raster.addEventListener('input', ereignis => {
+    const feld = ereignis.target;
+    if (!feld.dataset || !feld.dataset.grenze) return;
+
+    const wert = grenzeLesen(feld.value);
+    const ungueltig = Number.isNaN(wert);
+    feld.setAttribute('aria-invalid', ungueltig ? 'true' : 'false');
+    fehlerZeigen();
+    if (ungueltig) return; // die alte Grenze gilt weiter
+
+    grenzen[feld.dataset.bereich][feld.dataset.grenze] = wert;
+    allesAuffrischen();
+  });
 
   document.getElementById('markierungLeeren').addEventListener('click', () => {
     for (const feld of felder) {
       feld.value = '';
       feld.setAttribute('aria-invalid', 'false');
     }
-    for (const f of MARKIER_FELDER) grenzen[f] = null;
-    hinweis.textContent = '';
-    hinweis.className = 'nachladen-hinweis';
-    markierungSpeichern();
-    markierungStandZeigen();
-    markierungenAnwenden();
+    for (const b of BEREICHE) grenzen[b] = leereGrenzen();
+    fehlerZeigen();
+    allesAuffrischen();
   });
 
   markierungStandZeigen();
+  platzhalterSetzen();
 }
 
 /* ----------------------------------------------------------------- Starten */

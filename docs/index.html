@@ -98,37 +98,21 @@
     <div class="nachladen-inhalt markierung-inhalt">
       <p class="nachladen-text">
         Grenzen eintragen – jede Wertung, die die Grenze erreicht oder
-        übertrifft, wird in den Tabellen grün markiert. Leere Felder werden
-        nicht geprüft.
+        übertrifft, wird in den Tabellen grün markiert. Die Zeile
+        <strong>Alle</strong> gilt für jede Übung. Ein Wert bei Übung&nbsp;1,
+        Übung&nbsp;2 oder Finale ersetzt dort den Wert aus „Alle“. Leere Felder
+        werden nicht geprüft.
       </p>
 
-      <div class="markierung-felder">
-        <label class="feld-block">
-          <span class="feld-titel">D ab</span>
-          <input type="text" inputmode="decimal" class="feld-klein" data-grenze="d"
-                 placeholder="z. B. 10,5" autocomplete="off">
-        </label>
-        <label class="feld-block">
-          <span class="feld-titel">E ab</span>
-          <input type="text" inputmode="decimal" class="feld-klein" data-grenze="e"
-                 placeholder="z. B. 16" autocomplete="off">
-        </label>
-        <label class="feld-block">
-          <span class="feld-titel">T ab</span>
-          <input type="text" inputmode="decimal" class="feld-klein" data-grenze="t"
-                 placeholder="z. B. 16,5" autocomplete="off">
-        </label>
-        <label class="feld-block">
-          <span class="feld-titel">H ab</span>
-          <input type="text" inputmode="decimal" class="feld-klein" data-grenze="h"
-                 placeholder="z. B. 9,5" autocomplete="off">
-        </label>
-        <label class="feld-block">
-          <span class="feld-titel">Gesamt ab</span>
-          <input type="text" inputmode="decimal" class="feld-klein" data-grenze="gesamt"
-                 placeholder="z. B. 50" autocomplete="off">
-        </label>
-      </div>
+      <!-- Die Felder baut app.js (markierungStarten), eine Zeile je Bereich. -->
+      <div class="markierung-raster" id="markierungRaster"
+           role="group" aria-label="Grenzen je Übung und Teilnote"></div>
+
+      <p class="nachladen-fuss markierung-regel">
+        Übung&nbsp;1 und Übung&nbsp;2 sind die Übungen der Qualifikation.
+        Finale umfasst alle späteren Durchgänge: Finale, Halbfinale,
+        Team-Finale und Qualifikation&nbsp;II.
+      </p>
 
       <p id="markierungHinweis" class="nachladen-hinweis" role="status" aria-live="polite"></p>
 
