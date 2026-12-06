@@ -860,10 +860,14 @@ function zelleMarkieren(td) {
   const bereich = td.dataset.bereich;
   const wert = Number(td.dataset.wert);
 
+  // Jedes Kriterium hat seine eigene Farbe (erreicht-1, erreicht-2). Trifft
+  // beides zu, tragen beide Klassen - das CSS teilt die Zelle dann halb-halb.
   const erfuellt = [];
   kriterien.forEach((k, i) => {
     const grenze = k.grenzen[feld];
-    if (k.bereiche[bereich] && grenze !== null && erreicht(wert, grenze)) {
+    const trifft = k.bereiche[bereich] && grenze !== null && erreicht(wert, grenze);
+    td.classList.toggle('erreicht-' + (i + 1), trifft);
+    if (trifft) {
       erfuellt.push('Kriterium ' + (i + 1) + ': ' + MARKIER_NAMEN[feld]
         + ' ≥ ' + grenzeAnzeigen(grenze));
     }
@@ -908,7 +912,7 @@ function markierungStandZeigen() {
     }
   });
   document.getElementById('markierungStand').textContent = teile.length
-    ? 'Grün markiert – ' + teile.join(' · ')
+    ? 'Markiert – ' + teile.join(' · ')
     : 'Keine Kriterien eingestellt.';
 }
 
@@ -957,8 +961,11 @@ function markierungLaden() {
 
 /** Eine Karte je Kriterium: fünf Grenzfelder und drei Häkchen. */
 function kriteriumBauen(k, i) {
-  const karte = el('fieldset', 'kriterium');
-  karte.appendChild(el('legend', 'kriterium-titel', 'Kriterium ' + (i + 1)));
+  const karte = el('fieldset', 'kriterium kriterium-' + (i + 1));
+  const titel = el('legend', 'kriterium-titel');
+  titel.appendChild(el('span', 'kriterium-farbe'));
+  titel.appendChild(document.createTextNode('Kriterium ' + (i + 1)));
+  karte.appendChild(titel);
 
   const felder = el('div', 'kriterium-felder');
   for (const f of MARKIER_FELDER) {
